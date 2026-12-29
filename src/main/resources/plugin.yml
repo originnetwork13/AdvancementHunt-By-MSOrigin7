@@ -1,0 +1,26 @@
+name: AdvancementHunt
+version: '${version}'
+main: dev.advancementhunt.AdvancementHuntPlugin
+description: Two-player advancement hunting race with customizable boss bar timer and title reveals by MSOrigin7 (OriginNetwork).
+api-version: '26.1'
+authors:
+  - MSOrigin7
+  - OriginNetwork
+
+commands:
+  hunt:
+    description: Manage and start AdvancementHunt matches.
+    aliases:
+      - advhunt
+      - ah
+    usage: /hunt <start|rematch|stop|setup|pick|mode|join|leave|players|timer|reroll|skip|hint|goals|status|list|stats|history|reload>
+
+permissions:
+  advancementhunt.play:
+    description: Allows joining hunts and checking status or advancement lists.
+    default: true
+  advancementhunt.admin:
+    description: Allows starting, stopping, configuring, and reloading hunts.
+    default: op
+    children:
+      advancementhunt.play: true
